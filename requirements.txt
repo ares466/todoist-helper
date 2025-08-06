@@ -1,0 +1,3 @@
+todoist-api-python
+py2app
+tkcalendar
